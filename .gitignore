@@ -1,0 +1,9 @@
+build/*.asm
+build/*.lk
+build/*.lst
+build/*.map
+build/*.mem
+build/*.rel
+build/*.rst
+build/*.sym
+build/*.ihx

@@ -1,0 +1,6 @@
+feature RX_PPM
+set receiver_type = PPM
+set rssi_channel = 12
+set failsafe_procedure = RTH
+set failsafe_delay = 5
+save
